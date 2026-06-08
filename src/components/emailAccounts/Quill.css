@@ -1,0 +1,8 @@
+.ql-toolbar {
+  border-top-left-radius: 20px !important;
+  border-top-right-radius: 20px !important;
+}
+.ql-container {
+  border-bottom-left-radius: 20px !important;
+  border-bottom-right-radius: 20px !important;
+}
